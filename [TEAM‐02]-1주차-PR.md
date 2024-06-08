@@ -169,3 +169,9 @@ jobs:
 ## DB 다이어그램
 [숙소 예약 서비스 DB 다이어그램](https://dbdiagram.io/d/숙소-예약-서비스-66630ddf9713410b05077562)
 ![image](https://github.com/codesquad-masters2024-airdnb-team02/be-airdnb/assets/110909423/d7139643-2b33-4929-a85a-d233810e153b)
+
+<br></br>
+
+## 질문사항
+1. 프로젝트 요구사항에 가능하면 BDD로 하라고 나와있는데, BDD 방식으로 프로젝트 진행하는 경험이 도움이 될지 궁금합니다!!
+2. 프로젝트 패키지 구조를 어떤 식으로 하시는지 궁금합니다! 예를 들어 User 패키지에 서비스, 컨트롤러, 레포지토리를 묶어두는지, 아니면 Service, Controller, Repository 계층 별로 패키지 구조를 나누시나요?
