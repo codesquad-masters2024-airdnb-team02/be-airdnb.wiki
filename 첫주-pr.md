@@ -21,3 +21,12 @@ SpringBoot, Mysql, Nginx 를 각각의 컨테이너에 띄워 사용하도록 �
 	- dev-be브랜치에 반영된 내용으로 이미지를 빌드하여 springboot 컨테이너에 push 합니다. 
 - deploy
 	- ssh키를 통해 ec2에 접속하고 docker 컨테이너의 최신 상태를 반영합니다
+
+
+<details>
+  <summary>Click to expand</summary>
+  
+  ### Hidden Content
+
+  This is the content that will be revealed when you click on the summary.
+</details>
