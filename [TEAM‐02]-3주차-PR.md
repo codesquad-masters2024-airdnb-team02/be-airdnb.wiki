@@ -22,6 +22,7 @@ https://documenter.getpostman.com/view/23682428/2sA3XSBMC6
 #### 검색 조건에 대한 요구사항은 다음과 같이 임의로 정하고 구현하였습니다.
 <details>
 <summary>검색 조건</summary>
+
 #### 1. 숙박기간
 - 필수값 (NN)
 - 체크인 날짜를 선택했다면 체크아웃 날짜도 반드시 함께 넘어온다
