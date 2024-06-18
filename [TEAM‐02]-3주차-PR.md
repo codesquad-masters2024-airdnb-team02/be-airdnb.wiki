@@ -19,7 +19,8 @@ https://documenter.getpostman.com/view/23682428/2sA3XSBMC6
 - 외부 지도 api 사용하여 지도 기반 숙소 검색 결과 응답 기능 구현 예정
 
 검색 조건에 대한 요구사항은 다음과 같이 임의로 정하고 구현하였습니다.
-#### 검색 조건
+<details>
+<summary>검색 조건</summary>
 #### 1. 숙박기간
 - 필수값 (NN)
 - 체크인 날짜를 선택했다면 체크아웃 날짜도 반드시 함께 넘어온다
@@ -33,7 +34,7 @@ https://documenter.getpostman.com/view/23682428/2sA3XSBMC6
 #### 3. 인원
 - NULLABLE
 - 기본값 : 1명
-
+</details>
 
 ### ERD 변경 사항
 - Address가 Accommodation을 조회할 때 Join이 계속 발생해서 Accommodation 안에 Address 정보를 저장
